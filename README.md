@@ -28,7 +28,7 @@ Festival patterns differed. Holi averaged −11.3% across five years and was bel
 ### 5. Charts
 <img width="847" height="445" alt="image" src="https://github.com/user-attachments/assets/50f90adb-dc8e-4786-b6bc-66cc81863c28" />
           
-          Figure 1. Annual UPI transaction-volume growth by financial year, FY2019–20 to FY2025–26 (step 14a).
+               Figure 1. Annual UPI transaction-volume growth by financial year, FY2019–20 to FY2025–26 (step 14a).
 <img width="1003" height="445" alt="image" src="https://github.com/user-attachments/assets/b3ceeecc-50b4-4f0a-9b25-1ace8896d637" />
             
             Figure 2. Daily UPI transaction volume and seven-day average, May 2021 to June 2026 (step 15).
