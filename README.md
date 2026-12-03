@@ -26,16 +26,15 @@ Across 81 usable festival dates, the average festival-day effect was −3.17%, t
 Festival patterns differed. Holi averaged −11.3% across five years and was below normal in all five years. Diwali averaged +6.9%, influenced by a +23% result in 2024, and was below normal in only one of five years. Ganesh Chaturthi averaged −3.3% (step 21). These are observed associations and do not prove that festivals caused the changes.
 
 ### 5. Charts
-![Figure 1](figures/figure1.png)
+<img width="847" height="445" alt="image" src="https://github.com/user-attachments/assets/50f90adb-dc8e-4786-b6bc-66cc81863c28" />
 Figure 1. Annual UPI transaction-volume growth by financial year, FY2019–20 to FY2025–26 (step 14a).
-![Figure 2](figures/figure2.png)
+<img width="1003" height="445" alt="image" src="https://github.com/user-attachments/assets/b3ceeecc-50b4-4f0a-9b25-1ace8896d637" />
 Figure 2. Daily UPI transaction volume and seven-day average, May 2021 to June 2026 (step 15).
-![Figure 3](figures/figure3.png)
+<img width="855" height="447" alt="image" src="https://github.com/user-attachments/assets/f26a3b7c-f20b-4532-9eeb-66deb8d69915" />
 Figure 3. Average transaction value by weekday, July 2025 to June 2026 (step 16).
-![Figure 4](figures/figure4.png)
+<img width="927" height="468" alt="image" src="https://github.com/user-attachments/assets/32cf4e79-02c4-4316-83c7-7b11d7c23bb2" />
 Figure 4. Transaction-volume pattern around festival dates, 7 days before and after (step 20).
-![Figure 5](figures/figure5.png)
-Figure 5. Festival-day transaction-volume effect by festival and year (step 21).
+
 
 ### 6. Limitations
 The daily dataset covers approximately five years, and some festivals have only a small number of usable observations. Maha Shivaratri has two years and Ram Navami has three. Public holidays may influence transaction activity independently of festivals. The estimated effect changes slightly with the baseline window, although all three sensitivity estimates remain negative.
